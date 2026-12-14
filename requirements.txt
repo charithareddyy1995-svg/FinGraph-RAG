@@ -1,0 +1,8 @@
+streamlit
+google-genai
+networkx
+scikit-learn
+numpy
+pandas
+pypdf
+python-dotenv

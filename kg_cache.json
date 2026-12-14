@@ -1,0 +1,180 @@
+{
+  "JPM-10K-2026-P14": [
+    {
+      "source": "JPMorgan Chase",
+      "relation": "REPORTED_NET_REVENUE_OF",
+      "target": "$178.4 billion",
+      "doc_id": "JPM-10K-2026-P14"
+    },
+    {
+      "source": "JPMorgan Chase",
+      "relation": "REPORTED_NET_INTEREST_INCOME_OF",
+      "target": "$94.2 billion",
+      "doc_id": "JPM-10K-2026-P14"
+    },
+    {
+      "source": "JPMorgan Chase",
+      "relation": "ALLOCATED_TECHNOLOGY_SPEND_TO",
+      "target": "$17.5 billion",
+      "doc_id": "JPM-10K-2026-P14"
+    },
+    {
+      "source": "JPMorgan Chase",
+      "relation": "RELIES_ON_CLOUD_INFRASTRUCTURE_FROM",
+      "target": "Amazon Web Services (AWS)",
+      "doc_id": "JPM-10K-2026-P14"
+    },
+    {
+      "source": "JPMorgan Chase",
+      "relation": "RELIES_ON_CLOUD_INFRASTRUCTURE_FROM",
+      "target": "Microsoft Azure",
+      "doc_id": "JPM-10K-2026-P14"
+    },
+    {
+      "source": "Federal Reserve",
+      "relation": "REGULATES_THIRD-PARTY_RELATIONSHIPS_OF",
+      "target": "JPMorgan Chase",
+      "doc_id": "JPM-10K-2026-P14"
+    }
+  ],
+  "JPM-10K-2026-P42": [
+    {
+      "source": "JPMorgan Chase",
+      "relation": "RECORDED_CREDIT_LOSS_PROVISIONS_FOR",
+      "target": "commercial real estate (CRE) office loans and leveraged lending facilities",
+      "doc_id": "JPM-10K-2026-P42"
+    },
+    {
+      "source": "JPMorgan Chase",
+      "relation": "ACTS_AS_LEAD_REVOLVING_CREDIT_FACILITY_UNDERWRITER_FOR",
+      "target": "Meridian Global Logistics",
+      "doc_id": "JPM-10K-2026-P42"
+    },
+    {
+      "source": "JPMorgan Chase",
+      "relation": "ACTS_AS_LEAD_REVOLVING_CREDIT_FACILITY_UNDERWRITER_FOR",
+      "target": "Apex Semiconductor",
+      "doc_id": "JPM-10K-2026-P42"
+    },
+    {
+      "source": "JPMorgan Chase",
+      "relation": "MAINTAINS_CET1_CAPITAL_RATIO_OF",
+      "target": "15.3%",
+      "doc_id": "JPM-10K-2026-P42"
+    },
+    {
+      "source": "Federal Reserve",
+      "relation": "ENFORCES_MINIMUM_CET1_REQUIREMENT_OF",
+      "target": "12.0%",
+      "doc_id": "JPM-10K-2026-P42"
+    },
+    {
+      "source": "Commercial & Investment Bank",
+      "relation": "RECORDED_$1.8_BILLION_IN_CREDIT_LOSS_PROVISIONS_FOR",
+      "target": "JPMorgan Chase",
+      "doc_id": "JPM-10K-2026-P42"
+    }
+  ],
+  "APEX-10K-2026-P09": [
+    {
+      "source": "Taiwan Foundry Holdings",
+      "relation": "MANUFACTURES_WAFERS_FOR",
+      "target": "Apex Semiconductor",
+      "doc_id": "APEX-10K-2026-P09"
+    },
+    {
+      "source": "Apex Semiconductor",
+      "relation": "SUPPLIES_PRODUCTS_TO",
+      "target": "Microsoft Azure",
+      "doc_id": "APEX-10K-2026-P09"
+    },
+    {
+      "source": "Apex Semiconductor",
+      "relation": "SUPPLIES_PRODUCTS_TO",
+      "target": "Amazon Web Services",
+      "doc_id": "APEX-10K-2026-P09"
+    },
+    {
+      "source": "JPMorgan Chase",
+      "relation": "PROVIDES_CREDIT_LINE_TO",
+      "target": "Apex Semiconductor",
+      "doc_id": "APEX-10K-2026-P09"
+    },
+    {
+      "source": "Apex Semiconductor",
+      "relation": "GENERATES_REVENUE_FROM",
+      "target": "Microsoft Azure",
+      "doc_id": "APEX-10K-2026-P09"
+    },
+    {
+      "source": "Apex Semiconductor",
+      "relation": "GENERATES_REVENUE_FROM",
+      "target": "Amazon Web Services",
+      "doc_id": "APEX-10K-2026-P09"
+    }
+  ],
+  "MSFT-10K-2026-P27": [
+    {
+      "source": "Microsoft",
+      "relation": "GENERATES_REVENUE",
+      "target": "Intelligent Cloud",
+      "doc_id": "MSFT-10K-2026-P27"
+    },
+    {
+      "source": "Microsoft",
+      "relation": "SUPPLIES_AI_SERVICES_TO",
+      "target": "JPMorgan Chase",
+      "doc_id": "MSFT-10K-2026-P27"
+    },
+    {
+      "source": "Microsoft",
+      "relation": "SUPPLIES_AI_SERVICES_TO",
+      "target": "Helvetia Private Bank",
+      "doc_id": "MSFT-10K-2026-P27"
+    },
+    {
+      "source": "Microsoft",
+      "relation": "COMMITTED_CAPEX",
+      "target": "AI data center expansion",
+      "doc_id": "MSFT-10K-2026-P27"
+    },
+    {
+      "source": "Microsoft",
+      "relation": "PROCURES_ACCELERATORS_FROM",
+      "target": "Apex Semiconductor",
+      "doc_id": "MSFT-10K-2026-P27"
+    },
+    {
+      "source": "Azure AI services",
+      "relation": "GREW_BY_PERCENT",
+      "target": "34%",
+      "doc_id": "MSFT-10K-2026-P27"
+    }
+  ],
+  "TFH-20F-2026-P19": [
+    {
+      "source": "Taiwan Foundry Holdings",
+      "relation": "ACHIEVED_FOUNDRY_REVENUE_OF",
+      "target": "$92.3 billion",
+      "doc_id": "TFH-20F-2026-P19"
+    },
+    {
+      "source": "Taiwan Foundry Holdings",
+      "relation": "SUPPLIES_WAFERS_TO",
+      "target": "Apex Semiconductor",
+      "doc_id": "TFH-20F-2026-P19"
+    },
+    {
+      "source": "Apex Semiconductor",
+      "relation": "IS_A_CUSTOMER_OF",
+      "target": "Taiwan Foundry Holdings",
+      "doc_id": "TFH-20F-2026-P19"
+    },
+    {
+      "source": "Taiwan Foundry Holdings",
+      "relation": "SUBJECT_TO_EXPORT_CONTROL_LICENSING_BY",
+      "target": "U.S. BIS",
+      "doc_id": "TFH-20F-2026-P19"
+    }
+  ]
+}
